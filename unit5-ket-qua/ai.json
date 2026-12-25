@@ -1,0 +1,492 @@
+{
+ "key": "gem",
+ "answers": {
+  "u5e1": "BCCBBCBCCA",
+  "u5e2": "ABCCDDBDAB",
+  "u5e3": "ABABBBACCBBBBAB",
+  "u5e4": "CDABCABABCCBBBDCBABBDCBAABABCA",
+  "u5e5": "DBCACCBCDC",
+  "u5e6": "ACCDADCBDABD",
+  "u5e7": "BBCBB",
+  "u5e8": "CCBCC",
+  "u5pt": "DCBABCBDCCDBBBDDDDBBCBCABABBCDDDBCBBCCBC"
+ },
+ "A": {
+  "u5e3": {
+   "14": {
+    "a": "A",
+    "vi": "Nỗ lực giảm ô nhiễm, nhiều thành phố đã khuyến khích người dân sử dụng phương tiện giao thông công cộng.",
+    "ex": {
+     "a": [
+      "Câu thuộc chuyên đề **mệnh đề phân từ** với hai vế cùng chủ ngữ **many cities** (nhiều thành phố) chủ động thực hiện nỗ lực giảm ô nhiễm (*Because/As many cities are trying to reduce pollution, they have encouraged…*) → rút gọn mệnh đề chủ động bằng **phân từ hiện tại (V-ing)**: **Trying**.",
+      "Về sắc thái và độ tự nhiên, **Trying to reduce pollution, many cities have…** diễn tả mục tiêu/nỗ lực đang diễn ra song song với chính sách khuyến khích giao thông công cộng, tránh được cách lặp hai lần *to* khá gượng ở phương án D (*To try to reduce*)."
+     ],
+     "n": {
+      "B": "*Tried* (v3) bị thử / đã cố → phân từ quá khứ mang nghĩa bị động, sai vì chủ ngữ *many cities* là chủ thể chủ động nỗ lực giảm ô nhiễm.",
+      "C": "*Having tried* (vp) sau khi đã cố gắng → phân từ hoàn thành nhấn mạnh việc cố gắng đã hoàn tất trước khi khuyến khích người dân, không khớp với nỗ lực đang diễn ra song song.",
+      "D": "*To try* (inf) để cố gắng → tạo cụm *To try to reduce* lặp hai lần *to* khá gượng (nếu chỉ mục đích tự nhiên sẽ viết thẳng *To reduce pollution,…*, còn khi có *try* dùng phân từ *Trying to reduce* chuẩn hơn)."
+     },
+     "t": "Rút gọn mệnh đề chủ động chỉ nỗ lực/nguyên nhân song song: **Trying to + V, S + V** (tránh lặp *To try to V* gượng)."
+    }
+   }
+  },
+  "u5e4": {
+   "21": {
+    "a": "D",
+    "vi": "Năng lượng xanh làm giảm lượng khí thải độc hại, không giống như nhiên liệu hóa thạch.",
+    "ex": {
+     "a": [
+      "Chỗ trống đứng sau động từ **reduces** → cần một **cụm danh từ** đúng trật tự tiếng Anh (**Adj + N phụ + N chính**), nên tính từ **harmful** (độc hại) phải đứng đầu cụm, loại ngay A và C.",
+      "Về cấu tạo ngữ nghĩa: thứ năng lượng xanh làm giảm là **lượng phát thải** → danh từ chính (head noun) phải là **emissions** đứng cuối cụm, nên **D** (*harmful gases emissions*) có trật tự hợp lý hơn hẳn B (và trong tiếng Anh chuẩn tự nhiên nhất sẽ dùng danh từ phụ số ít *harmful gas emissions*).",
+      "Cụm **unlike fossil fuels** (không giống như nhiên liệu hóa thạch) tạo đối lập rõ ràng: nhiên liệu hóa thạch sinh khí thải ô nhiễm, còn năng lượng xanh giúp giảm **lượng khí thải độc hại** đó."
+     ],
+     "n": {
+      "A": "*gases emissions harmful* (np) sai trật tự → đặt tính từ *harmful* ở cuối cụm danh từ, trái hoàn toàn quy tắc Adj đứng trước N.",
+      "B": "*harmful emissions gases* (np) đảo ngược danh từ chính → đặt *gases* ở cuối làm danh từ chính sau *emissions* khiến cụm gượng gạo (dù đáp án đề cương ghi B); danh từ chính đúng phải là *emissions*.",
+      "C": "*gases harmful emissions* (np) sai trật tự → đặt tính từ *harmful* kẹp giữa hai danh từ *gases* và *emissions*, sai cấu tạo cụm danh từ."
+     },
+     "t": "Trật tự cụm danh từ: **Adj + N phụ + N chính** → **harmful gases emissions** (chuẩn tự nhiên nhất: *harmful gas emissions*; đáp án đề cương ghi B)."
+    }
+   }
+  },
+  "u5e5": {
+   "9": {
+    "a": "D",
+    "order": "c-a-f-b-d-e",
+    "vi": "Năng lượng sóng là nguồn năng lượng đến từ sóng biển hình thành khi gió thổi qua bề mặt đại dương. Năng lượng sóng được chuyển hóa thành điện năng bằng các thiết bị đặc biệt đặt trên bề mặt đại dương. Chiều cao, độ dài và tốc độ của sóng quyết định sản lượng năng lượng. Đại dương bao phủ gần hai phần ba bề mặt Trái Đất, nên năng lượng sóng có sẵn rộng khắp. Loại năng lượng này sạch vì nó không thải ra CO₂ hay các khí độc hại khác. Hơn nữa, nó còn có thể tái tạo, đáng tin cậy và sẽ không bao giờ cạn kiệt.",
+    "ex": {
+     "a": [
+      "Khối 1 — Định nghĩa và cơ chế tạo điện (**c → a → f**): **c** định nghĩa **Wave energy** hình thành trên “ocean surface”; **a** giải thích ngay cách biến năng lượng sóng thành điện nhờ thiết bị đặt trên chính “ocean surface” (đề in nhầm “fumed” thay vì “turned”); **f** nêu tiếp 3 yếu tố của sóng quyết định sản lượng điện (**energy production**).",
+      "Khối 2 — Ba ưu điểm liên tiếp (**b → d → e**): sau khi giải thích xong cơ chế, **b** mở sang ưu điểm thứ nhất là **widely available** (nhờ đại dương phủ 2/3 Trái Đất), nối sang **d** là ưu điểm **clean** (không thải CO₂, đề in nhầm “CO,”).",
+      "**e** khép đoạn bằng từ nối bổ sung **Furthermore, it is also renewable and reliable** để hoàn thiện bộ ba ưu điểm (sẵn có – sạch – tái tạo, không bao giờ cạn), tạo bố cục hai phần cực kỳ chặt chẽ."
+     ],
+     "n": {
+      "A": "c-f-d-a-b-e: chen câu cơ chế tạo điện **a** vào giữa các câu nêu ưu điểm **d** và **b – e**, làm đứt mạch “clean … Furthermore, renewable”.",
+      "B": "c-b-f-a-d-e: đáp án đề cương chen ưu điểm **b** (“widely available”) vào giữa định nghĩa **c** và cơ chế, lại nói sản lượng **f** trước khi giải thích cách tạo điện ở **a**.",
+      "C": "c-f-d-a-b-e: bị in trùng hoàn toàn với phương án A và mắc cùng lỗi trộn lẫn cơ chế tạo điện với các câu nêu ưu điểm."
+     },
+     "t": "Bố cục đoạn khoa học chuẩn: **định nghĩa + cơ chế (c → a → f)** rồi mới liệt kê **3 ưu điểm (b → d → e)**. *(Lỗi đề: A trùng C, “fumed”→“turned”, “CO,”→“CO₂”; đề cương tô nhầm B.)*"
+    }
+   }
+  },
+  "u5pt": {
+   "7": {
+    "a": "B",
+    "vi": "Tuy nhiên, nếu bạn đi chung xe (di chuyển cùng một nhóm người trên một chiếc ô tô), thì bạn đang chọn cách giúp đỡ môi trường.",
+    "ex": {
+     "a": [
+      "Chỗ trống đứng **đầu câu**, trước dấu phẩy → cần một **từ nối** liên kết logic với câu trước (*use public transport rather than your car* = hãy dùng phương tiện công cộng thay vì ô tô riêng của bạn).",
+      "Câu sau đề cập đến **carpool** (“travel together with a group of people in one car” = vẫn đi trên một chiếc ô tô nhưng ghép nhiều người) → đây là một **chuyển ý / ngoại lệ nhẹ** so với lời khuyên tránh dùng ô tô ở câu 1 (không phải ví dụ của “public transport”), nên **However** (tuy nhiên) chính xác hơn “For example”."
+     ],
+     "n": {
+      "A": "*In contrast* (advp) trái lại, ngược lại → biểu thị sự đối lập gay gắt giữa hai hướng hoàn toàn trái ngược, quá mạnh so với hai cách di chuyển cùng hướng bảo vệ môi trường.",
+      "C": "*For example* (advp) ví dụ → đáp án đề cương chọn C, nhưng *carpool* (đi chung ô tô cá nhân) không phải là ví dụ minh họa của *public transport* (giao thông công cộng) ở câu ngay trước.",
+      "D": "*Meanwhile* (adv) trong khi đó → dùng cho hai hành động diễn ra đồng thời, không diễn tả quan hệ ngoại lệ giữa dùng xe công cộng và đi chung ô tô."
+     },
+     "t": "**However** dùng để chuyển ý / nêu ngoại lệ nhẹ (*tránh đi ô tô → tuy nhiên nếu đi chung ô tô vẫn bảo vệ môi trường*); **For example** chỉ dùng khi câu sau là ví dụ trực tiếp của ý trước."
+    }
+   },
+   "16": {
+    "a": "D",
+    "order": "b-a-d-c",
+    "vi": "Về mặt tự nhiên, cháy rừng có liên quan trực tiếp đến hạn hán, vì hạn hán khiến thảm thực vật đủ khô để bốc cháy. Trong bối cảnh biến đổi khí hậu, tình trạng này trở nên tồi tệ hơn. Sự gia tăng nhiệt độ kèm theo các đợt nắng nóng cực đoan, gió khô dữ dội và những đợt hạn hán ngày càng kéo dài và thường xuyên khiến thảm thực vật dễ khô héo hơn và dễ bốc cháy với cường độ lớn hơn, dẫn đến sự xuất hiện của các vụ cháy rừng lớn hơn và cực đoan hơn. Hơn nữa, những hiện tượng khí hậu bất thường này làm kéo dài mùa cháy – khoảng thời gian trong năm xảy ra phần lớn các vụ cháy rừng – từ đó làm mất tính mùa vụ của nó.",
+    "ex": {
+     "a": [
+      "**b** mở đầu bằng quy luật nền tự nhiên (**Naturally, wildfires are directly related to drought…**); nối tiếp ngay là **a** dùng câu chuyển ý **In a context of climate change, this situation get worst** (lỗi ngữ pháp của đề: đúng là “gets worse”), trong đó “this situation” chỉ mối quan hệ cháy rừng – hạn hán ở **b**.",
+      "**d** giải thích cụ thể vì sao tình trạng xấu đi: liệt kê chuỗi **dị thường khí hậu** (**extreme periods of heat**, gió khô dữ dội, hạn hán kéo dài) làm thảm thực vật dễ cháy dữ dội hơn.",
+      "**c** kết đoạn bằng **Furthermore, these climatic anomalies…**: cụm “these climatic anomalies” quy chiếu trực tiếp về chuỗi hiện tượng cực đoan vừa nêu ở **d**, bổ sung hậu quả làm kéo dài mùa cháy và mất tính mùa vụ."
+     ],
+     "n": {
+      "A": "c-b-d-a: mở đoạn bằng “Furthermore, these climatic anomalies…” ở **c** khi chưa hề nêu hiện tượng bất thường nào trước đó.",
+      "B": "d-a-c-b: đáp án đề cương đẩy câu nền tự nhiên **b** xuống cuối làm câu kết vô lý, đồng thời nhét **a** vào giữa làm tách rời **c** (“these climatic anomalies”) khỏi **d**.",
+      "C": "c-d-b-a: đặt câu bổ sung **c** (“Furthermore…”) ở vị trí mở đoạn và đẩy câu chuyển ý ngắn **a** xuống kết đoạn, sai hoàn toàn mạch văn."
+     },
+     "t": "Mạch chuẩn (khớp bài gốc Pau Costa Foundation): **nền tự nhiên (b) → “this situation” (a) → liệt kê dị thường (d) → “Furthermore, these climatic anomalies” (c)**. *(Lỗi đề: “get worst”, “wildfires. and extremes.”; đề cương tô nhầm B.)*"
+    }
+   },
+   "39": {
+    "a": "B",
+    "vi": "Điều nào sau đây có thể được suy ra từ bài đọc?",
+    "ex": {
+     "a": [
+      "Dạng câu **suy luận (inferred)** — bài không nói nguyên văn cụm *played a crucial role*, nhưng đoạn 3 nêu trực tiếp cuộc **Industrial Revolution** đã dẫn đến «an **anthropogenic (human-caused) rise in greenhouse gas emissions**» và «introduced **coal** as a major source of energy».",
+      "Đoạn 4 nối tiếp chuỗi sự kiện đó: «Since that time, the **burning of fossil fuels has steadily increased**» và «Emissions of greenhouse gases have **skyrocketed** in the last 100 years» → suy ra chắc chắn **Cách mạng Công nghiệp đóng vai trò then chốt** trong việc làm tăng sự phụ thuộc vào nhiên liệu hóa thạch và phát thải khí nhà kính (**B**)."
+     ],
+     "n": {
+      "A": "*renewable energy sources has significantly reduced greenhouse gas emissions* → bài không hề nhắc năng lượng tái tạo; ngược lại, đoạn 4 khẳng định phát thải khí nhà kính đã tăng vọt («have skyrocketed»).",
+      "C": "*primarily caused by natural processes, and human activities have a minimal impact* → trái ngược trực tiếp đoạn 1 («at a higher pace than nature alone can explain», «due to human activities and the widespread use of fossil fuels»).",
+      "D": "*no immediate threat to biodiversity* → trái hẳn đoạn 5 («poses a serious threat to life on Earth») và đoạn 6 (nhiệt độ tăng biến đổi hệ sinh thái, nhiều loài sẽ tuyệt chủng)."
+     },
+     "t": "Suy luận từ **đoạn 3–4**: **Industrial Revolution** → khởi đầu dùng than đá và làm tăng vọt phát thải khí nhà kính (Độ chắc chắn: **cao**; khác đáp án đề cương C)."
+    }
+   },
+   "40": {
+    "a": "C",
+    "vi": "Câu nào sau đây tóm tắt tốt nhất toàn bộ bài đọc?",
+    "ex": {
+     "a": [
+      "Dạng **tóm tắt toàn bài (best summarizes the passage)**: cần bao quát trọn mạch nhân – quả qua cả 6 đoạn từ nguyên nhân đến hậu quả, không sai sự thật và không bỏ sót ý lớn.",
+      "Phương án **C** gom đủ từng mắt xích trọng tâm của bài: **đốt nhiên liệu hóa thạch** (đoạn 1–4) → **tăng phát thải khí nhà kính** (đoạn 2–4) → **nóng lên toàn cầu** (đoạn 1–2, 4) → **biến đổi khí hậu** (đoạn 5) → **ảnh hưởng hệ sinh thái và đe dọa các loài sinh vật** (đoạn 6)."
+     ],
+     "n": {
+      "A": "*synonymous terms* (thuật ngữ đồng nghĩa) → trái đoạn 5 vì tác giả phân biệt rõ *global warming* với *climate change*, đồng thời bỏ sót nguyên nhân đốt nhiên liệu hóa thạch và tác động lên sinh vật.",
+      "B": "*primarily caused by natural processes* (chủ yếu do quá trình tự nhiên) → trái ngược đoạn 1 («These rapid changes are due to human activities and … fossil fuels») và bỏ sót hoàn toàn khí nhà kính, biến đổi khí hậu, hệ sinh thái.",
+      "D": "*used for energy since the Industrial Revolution… extreme weather events* → quá hẹp vì thiếu các mắt xích trung tâm là **khí nhà kính** (đoạn 2), **sự nóng lên toàn cầu** (đoạn 1–2, 5) và nguy cơ tuyệt chủng của **các loài** (đoạn 6)."
+     },
+     "t": "Tóm tắt toàn bài: **đốt nhiên liệu hóa thạch** → **khí nhà kính** → **nóng lên toàn cầu** → **biến đổi khí hậu** → **hệ sinh thái & loài** (Độ chắc chắn: **cao**; khác đáp án đề cương B)."
+    }
+   }
+  }
+ },
+ "C": {
+  "u5e3": {
+   "14": {
+    "need": "phân từ hiện tại (V-ing) mở mệnh đề chủ động",
+    "steps": [
+     {
+      "k": "form",
+      "hl": [
+       "_",
+       "to reduce pollution,"
+      ],
+      "bub": "___ to reduce pollution ⇒ PHÂN TỪ CHỦ ĐỘNG",
+      "t": "Vị trí: đầu mệnh đề trước “to reduce”",
+      "b": "Chỗ trống đứng **đầu câu** trước cụm động từ nguyên mẫu **to reduce pollution,** → điền phân từ hiện tại **Trying** tạo cụm tự nhiên “Trying to reduce”, tránh lặp “To try to reduce” gượng."
+     },
+     {
+      "k": "clue",
+      "hl": [
+       "many cities"
+      ],
+      "bub": "many cities tự nỗ lực ⇒ CHỦ ĐỘNG",
+      "t": "Chủ ngữ: “many cities” chủ động",
+      "b": "Chủ ngữ vế chính **many cities** (nhiều thành phố) là bên **chủ động** nỗ lực giảm ô nhiễm (“As many cities are trying to reduce pollution…”) → loại dạng bị động **Tried**."
+     },
+     {
+      "k": "mean",
+      "hl": [
+       "have encouraged people to use public transport"
+      ],
+      "bub": "nỗ lực đang song song ⇒ dùng TRYING",
+      "t": "Nghĩa: nỗ lực song song với hành động",
+      "b": "Việc **nỗ lực giảm ô nhiễm** diễn ra **song song** với việc **have encouraged people to use public transport**, chưa kết thúc trước đó → chọn **Trying**, không dùng “Having tried”."
+     }
+    ],
+    "a": "**Trying** (ving) → *Trying to reduce pollution, many cities have encouraged…* = Nỗ lực giảm ô nhiễm…",
+    "n": {
+     "B": "Tried (v3): quá khứ phân từ bị động, sai vì “many cities” là chủ thể chủ động cố gắng.",
+     "C": "Having tried (vp): nhấn mạnh việc cố gắng đã xong trước khi khuyến khích người dân, lệch mạch song song.",
+     "D": "To try (inf): tạo cụm “To try to reduce” lặp hai lần “to” gượng; mục đích tự nhiên dùng “To reduce”."
+    },
+    "g": {
+     "B": "Sai bị động",
+     "C": "Sai thì",
+     "D": "Sai cấu trúc"
+    },
+    "t": "Rút gọn mệnh đề chủ động với *try to V*: **Trying to + V, S + V** (tránh lặp *To try to*)."
+   }
+  },
+  "u5e4": {
+   "21": {
+    "need": "cụm danh từ đúng trật tự làm tân ngữ",
+    "steps": [
+     {
+      "k": "form",
+      "hl": [
+       "reduces",
+       "_"
+      ],
+      "bub": "reduces + ___ ⇒ ADJ + N phụ + N chính",
+      "t": "Chỗ trống: tân ngữ cụm danh từ",
+      "b": "Sau động từ **reduces** cần một **cụm danh từ** theo trật tự **Adj + N phụ + N chính** → tính từ **harmful** (độc hại) bắt buộc đứng đầu cụm, loại ngay A và C."
+     },
+     {
+      "k": "clue",
+      "hl": [
+       "Green energy"
+      ],
+      "bub": "giảm lượng phát thải ⇒ N chính: EMISSIONS",
+      "t": "Xác định danh từ chính của cụm",
+      "b": "Thứ **Green energy** làm giảm là **lượng phát thải** → danh từ chính là **emissions** phải đứng cuối cụm, nên chọn **D (“harmful gases emissions”)** thay vì B (đảo ngược danh từ chính)."
+     },
+     {
+      "k": "mean",
+      "hl": [
+       "unlike fossil fuels"
+      ],
+      "bub": "khác nhiên liệu hóa thạch ⇒ GIẢM PHÁT THẢI",
+      "t": "Ngữ cảnh: đối lập nhiên liệu hóa thạch",
+      "b": "Vế **unlike fossil fuels** (không giống nhiên liệu hóa thạch) làm rõ nghĩa giảm **lượng khí thải độc hại** → **harmful gases emissions** đúng trật tự nhất trong 4 phương án (chuẩn tự nhiên nhất: “harmful gas emissions”)."
+     }
+    ],
+    "a": "**harmful gases emissions** (np) → *reduces harmful gases emissions* = giảm lượng khí thải độc hại (đặt đúng danh từ chính *emissions* ở cuối; chuẩn hơn nữa: *harmful gas emissions*).",
+    "n": {
+     "A": "gases emissions harmful (np): đặt tính từ harmful ở cuối cụm, sai hoàn toàn quy tắc tiếng Anh.",
+     "B": "harmful emissions gases (np): đảo ngược danh từ chính (đặt gases ở cuối thay vì emissions), gượng gạo dù là đáp án đề cương.",
+     "C": "gases harmful emissions (np): đặt tính từ harmful kẹp giữa hai danh từ, sai trật tự Adj + N."
+    },
+    "g": {
+     "A": "Sai trật tự",
+     "B": "Sai trật tự",
+     "C": "Sai trật tự"
+    },
+    "t": "**Adj + N phụ + N chính**: **harmful gases emissions** (chuẩn tự nhiên nhất: **harmful gas emissions**)."
+   }
+  },
+  "u5e5": {
+   "9": {
+    "steps": [
+     {
+      "k": "clue",
+      "hl": [
+       "c:Wave energy is the energy"
+      ],
+      "bub": "định nghĩa Wave energy ⇒ MỞ: c",
+      "t": "Mở: định nghĩa năng lượng sóng",
+      "b": "**c** giới thiệu khái niệm gốc **Wave energy is the energy coming from ocean waves** được tạo ra khi gió thổi qua bề mặt đại dương (“ocean surface”) → là câu **mở đoạn**.",
+      "lab": "Mở: c",
+      "ico": "🥇"
+     },
+     {
+      "k": "clue",
+      "hl": [
+       "a:placed on the ocean surface",
+       "f:determine the energy production"
+      ],
+      "bub": "cách tạo điện → sản lượng ⇒ a → f",
+      "t": "Cơ chế: chuyển hóa sóng và sản lượng",
+      "b": "**a** lặp lại cụm **ocean surface** từ **c** để giải thích cách chuyển sóng thành điện (đề in nhầm “fumed” thay cho “turned”), rồi **f** nêu tiếp các yếu tố quyết định **energy production** → khối cơ chế **c → a → f**.",
+      "lab": "Cơ chế: a → f",
+      "ico": "🔗"
+     },
+     {
+      "k": "mean",
+      "hl": [
+       "b:wave energy is widely available",
+       "d:This type of energy is clean"
+      ],
+      "bub": "ưu điểm 1 (sẵn có) → 2 (sạch) ⇒ b → d",
+      "t": "Ưu điểm: sẵn có rộng khắp và sạch",
+      "b": "Xong phần cơ chế, đoạn chuyển sang nhóm **ưu điểm**: **b** nêu tính **widely available** (biển phủ 2/3 Trái Đất), nối ngay với **d** nêu tính **clean** (không thải CO₂, đề in nhầm “CO,”) → cặp **b → d**.",
+      "lab": "Ưu điểm: b → d",
+      "ico": "💬"
+     },
+     {
+      "k": "clue",
+      "hl": [
+       "e:Furthermore, it is also renewable"
+      ],
+      "bub": "Furthermore, also… ⇒ KẾT: e",
+      "t": "Kết: bổ sung ưu điểm tái tạo, bền vững",
+      "b": "**e** bắt đầu bằng **Furthermore, it is also renewable and reliable, and will never run out** để cộng thêm ưu điểm cuối cùng sau **b – d** → chốt gọn đoạn văn ở **cuối**.",
+      "lab": "Kết: e",
+      "ico": "🏁"
+     }
+    ],
+    "a": "**D. c – a – f – b – d – e**: định nghĩa (c) → cách tạo điện (a) → yếu tố sản lượng (f) → 3 ưu điểm liên tiếp: sẵn có (b) → sạch (d) → tái tạo (e).",
+    "n": {
+     "A": "c-f-d-a-b-e: nhét cơ chế tạo điện a vào giữa các câu ưu điểm d và b – e, phá vỡ cặp “clean … Furthermore, renewable”.",
+     "B": "c-b-f-a-d-e: chen ưu điểm b vào giữa định nghĩa c và cơ chế, lại nêu sản lượng f trước khi nói cách chuyển sóng thành điện ở a.",
+     "C": "c-f-d-a-b-e: in trùng hoàn toàn phương án A và mắc cùng lỗi trộn cơ chế với các câu ưu điểm."
+    },
+    "g": {
+     "A": "Đứt mạch",
+     "B": "Sai thứ tự",
+     "C": "Trùng đáp án"
+    },
+    "t": "Đoạn mô tả công nghệ chuẩn: **định nghĩa + cơ chế (c → a → f)** rồi gom trọn **ưu điểm (b → d → e)**."
+   }
+  },
+  "u5pt": {
+   "7": {
+    "need": "từ nối chuyển ý / nêu ngoại lệ nhẹ",
+    "steps": [
+     {
+      "k": "form",
+      "hl": [
+       "_"
+      ],
+      "bub": "đầu câu + dấu phẩy ⇒ TỪ NỐI",
+      "t": "Chỗ trống: từ nối đầu câu",
+      "b": "Chỗ trống đứng **đầu câu** và theo sau là dấu phẩy → cần một **từ nối** thể hiện quan hệ logic giữa câu này với câu trước (khuyên dùng phương tiện công cộng thay vì ô tô riêng)."
+     },
+     {
+      "k": "clue",
+      "hl": [
+       "carpool",
+       "in one car"
+      ],
+      "bub": "vẫn đi 1 ô tô ⇒ NGOẠI LỆ câu trước",
+      "t": "Dấu hiệu: vẫn dùng ô tô (đi chung)",
+      "b": "Câu trước khuyên bỏ ô tô để dùng phương tiện công cộng, nhưng câu này lại nêu **carpool** (**in one car** = đi chung trên một chiếc ô tô) → không phải ví dụ của xe công cộng mà là **ngoại lệ nhẹ**."
+     },
+     {
+      "k": "mean",
+      "hl": [
+       "choosing to help the environment"
+      ],
+      "bub": "ngoại lệ nhưng vẫn TỐT ⇒ HOWEVER",
+      "t": "Chọn từ nối chuyển ý vừa phải",
+      "b": "Dù vẫn đi ô tô nhưng ghép nhiều người vẫn **giúp đỡ môi trường** → cần từ nối chuyển ý nhẹ là **However** (tuy nhiên), không dùng **In contrast** (quá đối lập) hay **For example**."
+     }
+    ],
+    "a": "**However** (conj) = tuy nhiên → chuyển ý nhẹ từ “tránh đi ô tô” sang “vẫn đi ô tô nhưng đi chung”.",
+    "n": {
+     "A": "In contrast (advp): trái lại — mức đối lập quá mạnh, không hợp hai giải pháp cùng bảo vệ môi trường.",
+     "C": "For example (advp): ví dụ — carpool dùng ô tô cá nhân nên không phải ví dụ của phương tiện công cộng.",
+     "D": "Meanwhile (adv): trong khi đó — chỉ hai hành động diễn ra đồng thời, sai quan hệ logic."
+    },
+    "g": {
+     "A": "Sai quan hệ",
+     "C": "Sai quan hệ",
+     "D": "Sai quan hệ"
+    },
+    "t": "**However** = tuy nhiên (chuyển ý/ngoại lệ nhẹ); **For example** = ví dụ minh họa trực tiếp."
+   },
+   "16": {
+    "steps": [
+     {
+      "k": "clue",
+      "hl": [
+       "b:Naturally, wildfires are directly related"
+      ],
+      "bub": "Naturally… (quy luật nền) ⇒ MỞ: b",
+      "t": "Mở: nêu quy luật tự nhiên ban đầu",
+      "b": "**b** bắt đầu bằng trạng từ **Naturally** để đặt nền tảng chung về mối liên hệ tự nhiên giữa **wildfires** và **drought** (làm thực vật đủ khô để cháy) → là câu **mở đoạn** chuẩn.",
+      "lab": "Mở: b",
+      "ico": "🥇"
+     },
+     {
+      "k": "clue",
+      "hl": [
+       "a:context of climate change",
+       "a:this situation"
+      ],
+      "bub": "this situation ⇒ CHUYỂN Ý từ b: a",
+      "t": "Chuyển ý: tệ hơn do biến đổi khí hậu",
+      "b": "**a** dùng cụm **this situation** để quy chiếu trực tiếp tình trạng cháy rừng do hạn hán ở **b**, mở sang bối cảnh **climate change** làm mọi thứ tồi tệ hơn (đề lỗi “get worst”) → đứng **ngay sau b**.",
+      "lab": "Chuyển: a",
+      "ico": "🔗"
+     },
+     {
+      "k": "mean",
+      "hl": [
+       "d:extreme periods of heat",
+       "d:increasingly prolonged and frequent droughts"
+      ],
+      "bub": "nêu rõ các dị thường khí hậu ⇒ NỐI: d",
+      "t": "Chi tiết: các hiện tượng cực đoan",
+      "b": "**d** chứng minh cụ thể vì sao tình trạng xấu đi bằng chuỗi hiện tượng cực đoan: **extreme periods of heat**, gió khô dữ dội và **prolonged and frequent droughts** gây cháy rừng lớn hơn → đứng **sau a**.",
+      "lab": "Chi tiết: d",
+      "ico": "💬"
+     },
+     {
+      "k": "clue",
+      "hl": [
+       "c:Furthermore, these climatic anomalies"
+      ],
+      "bub": "these climatic anomalies ⇒ KẾT sau d: c",
+      "t": "Kết: hệ quả kéo dài mùa cháy",
+      "b": "**c** mở bằng **Furthermore, these climatic anomalies** quy chiếu ngay vào chuỗi hiện tượng cực đoan ở **d**, bổ sung hệ quả kéo dài mùa cháy và làm mất tính mùa vụ → đứng **cuối**.",
+      "lab": "Kết: c",
+      "ico": "🏁"
+     }
+    ],
+    "a": "**D. b – a – d – c**: quy luật tự nhiên (b) → biến đổi khí hậu làm “this situation” tệ hơn (a) → liệt kê dị thường (d) → “these climatic anomalies” kéo dài mùa cháy (c).",
+    "n": {
+     "A": "c-b-d-a: mở đầu bằng “Furthermore, these climatic anomalies…” khi chưa có hiện tượng bất thường nào được nhắc trước đó.",
+     "B": "d-a-c-b: đẩy câu nền tự nhiên b xuống tận cuối, còn nhét a vào giữa làm tách rời c (“these climatic anomalies”) khỏi d.",
+     "C": "c-d-b-a: đặt câu bổ sung c (“Furthermore…”) ở đầu đoạn và câu chuyển ý ngắn a ở cuối, phá hỏng hoàn toàn mạch lập luận."
+    },
+    "g": {
+     "A": "Sai mở – kết",
+     "B": "Sai mở – kết",
+     "C": "Sai mở – kết"
+    },
+    "t": "Bám 2 cầu nối quy chiếu: **nền tự nhiên (b) → “this situation” (a)** và **dị thường (d) → “these climatic anomalies” (c)**."
+   },
+   "39": {
+    "need": "suy luận có căn cứ từ nội dung bài đọc",
+    "steps": [
+     {
+      "k": "clue",
+      "hl": [
+       "can be inferred",
+       "from the passage"
+      ],
+      "bub": "inferred ⇒ SUY LUẬN BÁM CHẶT BÀI ĐỌC",
+      "t": "Dạng bài: câu hỏi suy luận",
+      "b": "Câu hỏi **can be inferred from the passage** đòi hỏi rút ra kết luận **có căn cứ vững chắc trong bài** (dù bài không nói nguyên văn) và loại ngay mọi phương án trái bài."
+     },
+     {
+      "k": "mean",
+      "hl": [],
+      "bub": "đoạn 3–4: Cách mạng CN → than & khí thải",
+      "t": "Chuỗi bằng chứng ở đoạn 3 và đoạn 4",
+      "b": "Đoạn 3 viết Cách mạng Công nghiệp «led to the start of an **anthropogenic rise in greenhouse gas emissions**» và đưa **than đá** thành nguồn năng lượng chính; đoạn 4 nối tiếp: từ đó việc đốt nhiên liệu hóa thạch **tăng đều đặn** và phát thải **tăng vọt**."
+     },
+     {
+      "k": "mean",
+      "hl": [],
+      "bub": "B khớp đoạn 3–4, A/C/D trái bài ⇒ CHỐT B",
+      "t": "Loại 3 phương án sai, chốt B",
+      "b": "Suy ra **Cách mạng Công nghiệp đóng vai trò then chốt** đẩy mạnh phụ thuộc nhiên liệu hóa thạch và phát thải (**B**). Ba phương án **A, C, D** đều trái hẳn thông tin trong đoạn 1, 4, 5, 6."
+     }
+    ],
+    "a": "**B** → suy luận chặt chẽ từ đoạn 3–4: Cách mạng Công nghiệp mở đầu kỷ nguyên dùng than đá rộng rãi và làn sóng phát thải khí nhà kính tăng vọt.",
+    "n": {
+     "A": "renewable energy sources has significantly reduced emissions: bài không nhắc năng lượng tái tạo và đoạn 4 nói phát thải đã tăng vọt.",
+     "C": "primarily caused by natural processes, minimal human impact: trái hẳn đoạn 1 khẳng định biến đổi nhanh là do hoạt động con người và nhiên liệu hóa thạch.",
+     "D": "no immediate threat to biodiversity: trái đoạn 5 (đe dọa nghiêm trọng sự sống) và đoạn 6 (hệ sinh thái biến đổi, nhiều loài có nguy cơ tuyệt chủng)."
+    },
+    "g": {
+     "A": "Bài không nói",
+     "C": "Trái bài",
+     "D": "Trái bài"
+    },
+    "t": "Suy luận từ **đoạn 3–4**: **Industrial Revolution** khởi đầu sự phụ thuộc **fossil fuels** và tăng mạnh **greenhouse gas emissions**."
+   },
+   "40": {
+    "need": "câu tóm tắt đầy đủ mạch ý chính toàn bài",
+    "steps": [
+     {
+      "k": "clue",
+      "hl": [
+       "best summarizes",
+       "the passage"
+      ],
+      "bub": "tóm tắt toàn bài ⇒ ĐỦ MẠCH 6 ĐOẠN",
+      "t": "Dạng bài: tóm tắt toàn bài đọc",
+      "b": "Câu hỏi **best summarizes the passage** yêu cầu chọn câu bao quát trọn mạch **nguyên nhân → cơ chế → hậu quả** của cả 6 đoạn, không sai sự thật và không bỏ sót ý lớn."
+     },
+     {
+      "k": "mean",
+      "hl": [],
+      "bub": "nhiên liệu → khí → nóng → khí hậu → loài",
+      "t": "Ghép chuỗi ý chính từ đoạn 1 đến 6",
+      "b": "Đoạn 1–4 nói **đốt nhiên liệu hóa thạch** làm tăng **phát thải khí nhà kính** gây **nóng lên toàn cầu**; đoạn 5 nối sang **biến đổi khí hậu**; đoạn 6 nêu hậu quả biến đổi **hệ sinh thái** và đe dọa **nhiều loài tuyệt chủng**."
+     },
+     {
+      "k": "mean",
+      "hl": [],
+      "bub": "C gom đủ 5 mắt xích, loại A/B/D ⇒ CHỐT C",
+      "t": "Đối chiếu và loại 3 bẫy sai/thiếu",
+      "b": "Chỉ phương án **C** bao trọn chuỗi nhân – quả của cả bài. **A** sai ở **synonymous** (trái đoạn 5), **B** sai ở **primarily caused by natural processes** (trái đoạn 1), còn **D** bỏ sót khí nhà kính, nóng lên toàn cầu và sinh vật."
+     }
+    ],
+    "a": "**C** → bao quát đầy đủ chuỗi ý chính 6 đoạn: đốt nhiên liệu hóa thạch → tăng khí nhà kính → nóng lên toàn cầu → biến đổi khí hậu → ảnh hưởng hệ sinh thái và đe dọa các loài.",
+    "n": {
+     "A": "synonymous terms: trái đoạn 5 vì bài phân biệt rõ hai khái niệm, đồng thời bỏ sót nguyên nhân và hậu quả sinh thái.",
+     "B": "primarily caused by natural processes: trái đoạn 1 (biến đổi nhanh do con người và nhiên liệu hóa thạch) và bỏ sót khí nhà kính, biến đổi khí hậu, hệ sinh thái.",
+     "D": "used for energy since the Industrial Revolution…: quá hẹp, thiếu mắt xích khí nhà kính, nóng lên toàn cầu và nguy cơ tuyệt chủng của các loài."
+    },
+    "g": {
+     "A": "Trái bài",
+     "B": "Trái bài",
+     "D": "Quá hẹp"
+    },
+    "t": "Tóm tắt toàn bài: ghép đủ **nguyên nhân (fossil fuels)** → **cơ chế (greenhouse gases / global warming)** → **hệ quả (climate change / ecosystems / species)**."
+   }
+  }
+ }
+}
